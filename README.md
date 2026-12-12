@@ -62,6 +62,8 @@ whose last line is unfinished says so instead of quietly dropping it, and an imp
 replaces what is on the page. `?example=1` (or the Example button) shows the bundled example as a
 preview that never touches the saved ledger; editing it asks once before it becomes the ledger.
 
+Live: <https://hamza44ahmed55.github.io/05-spending-tracker/>
+
 ## Tests
 
 ```bash
